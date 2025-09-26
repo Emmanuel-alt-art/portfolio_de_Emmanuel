@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réalisation</title>
+    <link rel="stylesheet" href="Style.css" />
+    <style>
+        /* --- Page Réalisations --- */
+        .realisations-section {
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #00bcd4;
+        }
+
+        .page-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #ccc;
+        }
+
+        .realisations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .realisation-card {
+            background: #161b22;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .realisation-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+        }
+
+        .realisation-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .realisation-card h3 {
+            margin: 15px 0 5px;
+            color: #00bcd4;
+            font-size: 1.2rem;
+        }
+
+        .realisation-card p {
+            padding: 0 15px 20px;
+            font-size: 0.95rem;
+            color: #ddd;
+        }
+
+        /* --- Lightbox --- */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 80%;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+            animation: zoomIn 0.3s ease-in-out;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0.7);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .lightbox .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 2rem;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .lightbox .close:hover {
+            color: #00bcd4;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2 class="logo">Chègun Emmanuel</h2>
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="services.html">Services</a>
+            <a href="a_propos.html">A propos</a>
+            <a href="contacts.html">Contacts</a>
+            <a style="background: #00bcd4; padding: 10px 12px;border-radius: 12px;" href="réalisation.html">Réalisations</a>
+        </nav>
+    </header>
+
+    <section class="realisations-section">
+        <h1 class="page-title">Mes Réalisations</h1>
+        <p class="page-subtitle">Clique sur une image pour l'agrandir :</p>
+
+        <div class="realisations-grid">
+            <div class="realisation-card">
+                <img src="image/projet1.jpg" alt="Projet 1" onclick="openLightbox(this)">
+                <h3>Projet 1</h3>
+                <p>Description brève du projet ou de la réalisation.</p>
+            </div>
+
+            <div class="realisation-card">
+                <img src="image/projet2.jpg" alt="Projet 2" onclick="openLightbox(this)">
+                <h3>Projet 2</h3>
+                <p>Description brève du projet ou de la réalisation.</p>
+            </div>
+
+            <div class="realisation-card">
+                <img src="image/projet3.jpg" alt="Projet 3" onclick="openLightbox(this)">
+                <h3>Projet 3</h3>
+                <p>Description brève du projet ou de la réalisation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+        <span class="close" onclick="closeLightbox()">✖</span>
+        <img id="lightbox-img" src="" alt="Aperçu">
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Chègun Emmanuel | Tous droits réservés</p>
+        <p>Réalisé par E-TEC</p>
+        <p>Email : <a href="mailto:chegunemmanuel@gmail.com">chegunemmanuel@gmail.com</a> | Tél : +229 95 46 89 13</p>
+    </footer>
+
+    <script>
+        function openLightbox(imgElement) {
+            const lightbox = document.getElementById("lightbox");
+            const lightboxImg = document.getElementById("lightbox-img");
+            lightboxImg.src = imgElement.src;
+            lightbox.style.display = "flex";
+        }
+
+        function closeLightbox(event) {
+            if (!event || event.target === document.getElementById("lightbox")) {
+                document.getElementById("lightbox").style.display = "none";
+            }
+        }
+    </script>
+</body>
+
+</html>

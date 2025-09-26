@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="Style.css">
+    <style>
+        /* --- Section Services --- */
+        .services-section {
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #00bcd4;
+        }
+
+        .page-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #ccc;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: #161b22;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            color: #00bcd4;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #00bcd4;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .service-card p {
+            color: #ddd;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2 class="logo">Chègun Emmanuel</h2>
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a style="background: #00bcd4; padding: 10px 12px;border-radius: 12px;" href="services.html">Services</a>
+            <a href="a_propos.html">A propos</a>
+            <a href="contacts.html">Contacts</a>
+            <a href="réalisation.html">Réalisations</a>
+            
+        </nav>
+    </header>
+
+    <section class="services-section">
+        <h1 class="page-title">Nos Services</h1>
+        <p class="page-subtitle">Voici ce que nous proposons pour accompagner vos projets :</p>
+
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Développement Web</h3>
+                <p>Création de sites web modernes, rapides et optimisés pour tous les appareils (PC, tablettes, smartphones).</p>
+            </div>
+
+            
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Maintenance & Support</h3>
+                <p>Suivi technique, mise à jour régulière et résolution rapide des problèmes pour assurer la stabilité de vos projets.</p>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Design UI/UX</h3>
+                <p>Création d’interfaces attractives et ergonomiques pour améliorer l’expérience utilisateur.</p>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Hébergement & Déploiement</h3>
+                <p>Mise en ligne sécurisée de vos projets sur des serveurs fiables avec configuration optimisée.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Chègun Emmanuel | Tous droits réservés</p>
+        <p>Réalisé par E-TEC</p>
+        <p>Email : <a href="mailto:chegunemmanuel@gmail.com">chegunemmanuel@gmail.com</a> | Tél : +229 95 46 89 13</p>
+    </footer>
+</body>
+
+</html>

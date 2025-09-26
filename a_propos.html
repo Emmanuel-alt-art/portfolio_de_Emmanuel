@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos</title>
+    <link rel="stylesheet" href="Style.css">
+    <style>
+        /* --- Section A propos --- */
+        .about-section {
+            padding: 50px 10%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+            text-align: left;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .about-text h1 {
+            font-size: 2rem;
+            color: #00bcd4;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            font-size: 1rem;
+            color: #ddd;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .about-logo {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about-logo img {
+            max-width: 250px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .highlight {
+            color: #00bcd4;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .about-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-text,
+            .about-logo {
+                flex: none;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2 class="logo">Chègun Emmanuel</h2>
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="services.html">Services</a>
+            <a style="background: #00bcd4; padding: 10px 12px;border-radius: 12px;" href="a_propos.html">A propos</a>
+            <a href="contacts.html">Contacts</a>
+            <a href="réalisation.html">Réalisations</a>
+        </nav>
+    </header>
+
+    
+    <section class="about-section">
+        <div class="about-text">
+            <h1>À propos de moi</h1>
+            <p>
+                Je suis <span class="highlight">HOUNMENOU Chègun Emmanuel</span>,je fais de l'informatique et la télécommunication, passionné par le développement web, la création de solutions numériques modernes et l'électronique.
+                Mon objectif est d’aider les particuliers et entreprises à bâtir des plateformes professionnelles, esthétiques et performantes.
+            </p>
+            <p>
+                Ce site a été conçu et développé sous la marque <span class="highlight">E-TEC</span>, 
+                une initiative dédiée à l’innovation et à l’accompagnement digital. 
+                <br><br>
+                <strong>📍 Mission :</strong> Créer des projets modernes qui répondent à vos besoins.
+                <br>
+                <strong>🚀 Vision :</strong> Offrir des solutions accessibles et performantes pour tous.
+            </p>
+        </div>
+
+        <!-- Logo E-TEC -->
+        <div class="about-logo">
+            <img src="E-TEC1.jpg" alt="Logo E-TEC (à remplacer)">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Chègun Emmanuel | Tous droits réservés</p>
+        <p>Réalisé par E-TEC</p>
+        <p>Email : <a href="mailto:chegunemmanuel@gmail.com">chegunemmanuel@gmail.com</a> | Tél : +229 95 46 89 13</p>
+    </footer>
+</body>
+
+</html>
